@@ -1,0 +1,13 @@
+{
+    "Servers": {
+        "1": {
+            "Name": "aivendb",
+            "Group": "GROUP_TEST",
+            "Host": "ipl-db-sanchitjain1107-8f77.h.aivencloud.com",
+            "Port": 26083,
+            "MaintenanceDB": "defaultdb",
+            "Username": "avnadmin",
+            "SSLMode": "require"
+        }
+    }
+}
